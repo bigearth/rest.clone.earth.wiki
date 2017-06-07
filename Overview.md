@@ -26,4 +26,4 @@
 * `POST` `/users/:id/clones` create a new clone for a user
 * `GET`	`/users/:id/clones/:id` display a specific clone for a user
 * `PATCH/PUT`	`/users/:id/clones/:id` update a specific clone for a user
-* `DELETE` `/users/:id/clone:id` delete a specific clone for a user
+* `DELETE` `/users/:id/clones/:id` delete a specific clone for a user
