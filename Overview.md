@@ -15,10 +15,15 @@
 #### User
 
 * `GET`	`/users` display a list of all users
+  * `curl -X GET -H "Content-Type: application/json" -H "Accept:application/json" http://rest.clone.earth/users`
 * `POST` `/users` create a new user
+  * `curl -X POST -H "Content-Type: application/json" -H "Accept:application/json" -d "{\"name\": \"gabr13l\"}" http://rest.clone.earth/users`
 * `GET`	`/users/:id` display a specific user
+  * `curl -X GET -H "Content-Type: application/json" -H "Accept:application/json" http://rest.clone.earth/users/gabr13l`
 * `PATCH/PUT`	`/users/:id` update a specific user
+  * `curl -X PUT -H "Content-Type: application/json" -H "Accept:application/json" -d "{\"name\": \"gabriel\"}" http://rest.clone.earth/users/gabr13l`
 * `DELETE` `/users/:id` delete a specific user
+  * `curl -X DELETE -H "Content-Type: application/json" -H "Accept:application/json" http://rest.clone.earth/users/gabriel`
 
 #### Clone
 
